@@ -72,8 +72,8 @@ CONFIG_IPMMU_VMSA                               note<'LP: #1718734'>
 CONFIG_KERNEL_ZSTD                              policy<{'arm64': '-'}>
 CONFIG_KERNEL_ZSTD                              note<'we use arch/arm64/boot/Image.gz'>
 
-CONFIG_KVM                                      policy<{'arm64': 'y', 'arm64-qcom-rt': 'n'}>
-CONFIG_KVM                                      note<'TODO: update note'>
+CONFIG_KVM                                      policy<{'arm64': 'y'}>
+CONFIG_KVM                                      note<'Enabled on qcom-rt as well; no Kconfig-level RT/KVM conflict'>
 
 CONFIG_MMC_SDHCI                                policy<{'arm64': 'y'}>
 CONFIG_MMC_SDHCI                                note<'installation essential on omap/highbank'>
@@ -265,7 +265,7 @@ CONFIG_ARCH_XGENE                               policy<{'arm64': 'n'}>
 CONFIG_ARCH_ZYNQMP                              policy<{'arm64': 'n'}>
 CONFIG_ARC_EMAC_CORE                            policy<{'arm64': '-'}>
 CONFIG_ARM64_CONTPTE                            policy<{'arm64': 'y', 'arm64-qcom-rt': '-'}>
-CONFIG_ARM64_ERRATUM_834220                     policy<{'arm64': 'y', 'arm64-qcom-rt': '-'}>
+CONFIG_ARM64_ERRATUM_834220                     policy<{'arm64': 'y'}>
 CONFIG_ARMADA_37XX_CLK                          policy<{'arm64': '-'}>
 CONFIG_ARMADA_37XX_RWTM_MBOX                    policy<{'arm64': '-'}>
 CONFIG_ARMADA_37XX_WATCHDOG                     policy<{'arm64': '-'}>
@@ -988,7 +988,7 @@ CONFIG_GPIO_XGENE_SB                            policy<{'arm64': '-'}>
 CONFIG_GPIO_XLP                                 policy<{'arm64': '-'}>
 CONFIG_GPIO_ZYNQ                                policy<{'arm64': '-'}>
 CONFIG_GPIO_ZYNQMP_MODEPIN                      policy<{'arm64': '-'}>
-CONFIG_GUEST_PERF_EVENTS                        policy<{'arm64': 'y', 'arm64-qcom-rt': '-'}>
+CONFIG_GUEST_PERF_EVENTS                        policy<{'arm64': 'y'}>
 CONFIG_GUNYAH                                   policy<{'arm64': '-'}>
 CONFIG_GUNYAH_DRIVERS                           policy<{'arm64': '-'}>
 CONFIG_GUNYAH_IOEVENTFD                         policy<{'arm64': '-'}>
@@ -999,15 +999,15 @@ CONFIG_GUNYAH_VCPU                              policy<{'arm64': '-'}>
 CONFIG_GUNYAH_WATCHDOG                          policy<{'arm64': 'y'}>
 CONFIG_HAVE_KERNEL_GZIP                         policy<{'arm64': '-'}>
 CONFIG_HAVE_KERNEL_ZSTD                         policy<{'arm64': '-'}>
-CONFIG_HAVE_KVM_CPU_RELAX_INTERCEPT             policy<{'arm64': 'y', 'arm64-qcom-rt': '-'}>
-CONFIG_HAVE_KVM_DIRTY_RING                      policy<{'arm64': 'y', 'arm64-qcom-rt': '-'}>
-CONFIG_HAVE_KVM_DIRTY_RING_ACQ_REL              policy<{'arm64': 'y', 'arm64-qcom-rt': '-'}>
-CONFIG_HAVE_KVM_IRQCHIP                         policy<{'arm64': 'y', 'arm64-qcom-rt': '-'}>
-CONFIG_HAVE_KVM_IRQ_BYPASS                      policy<{'arm64': 'y', 'arm64-qcom-rt': '-'}>
-CONFIG_HAVE_KVM_IRQ_ROUTING                     policy<{'arm64': 'y', 'arm64-qcom-rt': '-'}>
-CONFIG_HAVE_KVM_MSI                             policy<{'arm64': 'y', 'arm64-qcom-rt': '-'}>
-CONFIG_HAVE_KVM_READONLY_MEM                    policy<{'arm64': 'y', 'arm64-qcom-rt': '-'}>
-CONFIG_HAVE_KVM_VCPU_RUN_PID_CHANGE             policy<{'arm64': 'y', 'arm64-qcom-rt': '-'}>
+CONFIG_HAVE_KVM_CPU_RELAX_INTERCEPT             policy<{'arm64': 'y'}>
+CONFIG_HAVE_KVM_DIRTY_RING                      policy<{'arm64': 'y'}>
+CONFIG_HAVE_KVM_DIRTY_RING_ACQ_REL              policy<{'arm64': 'y'}>
+CONFIG_HAVE_KVM_IRQCHIP                         policy<{'arm64': 'y'}>
+CONFIG_HAVE_KVM_IRQ_BYPASS                      policy<{'arm64': 'y'}>
+CONFIG_HAVE_KVM_IRQ_ROUTING                     policy<{'arm64': 'y'}>
+CONFIG_HAVE_KVM_MSI                             policy<{'arm64': 'y'}>
+CONFIG_HAVE_KVM_READONLY_MEM                    policy<{'arm64': 'y'}>
+CONFIG_HAVE_KVM_VCPU_RUN_PID_CHANGE             policy<{'arm64': 'y'}>
 CONFIG_HAVE_SCHED_AVG_IRQ                       policy<{'arm64-qcom-rt': 'y'}>
 CONFIG_HBMC_AM654                               policy<{'arm64': '-'}>
 CONFIG_HI3660_MBOX                              policy<{'arm64': '-'}>
@@ -1168,7 +1168,7 @@ CONFIG_IP_NF_TARGET_MASQUERADE                  policy<{'arm64': 'm', 'arm64-qco
 CONFIG_IP_NF_TARGET_NETMAP                      policy<{'arm64': 'm', 'arm64-qcom-rt': '-'}>
 CONFIG_IP_NF_TARGET_REDIRECT                    policy<{'arm64': 'm', 'arm64-qcom-rt': '-'}>
 CONFIG_IP_NF_TARGET_TTL                         policy<{'arm64': 'm', 'arm64-qcom-rt': '-'}>
-CONFIG_IRQ_BYPASS_MANAGER                       policy<{'arm64': 'y', 'arm64-qcom-rt': 'm'}>
+CONFIG_IRQ_BYPASS_MANAGER                       policy<{'arm64': 'y'}>
 CONFIG_IRQ_TIME_ACCOUNTING                      policy<{'arm64': 'n', 'arm64-qcom-rt': 'y'}>
 CONFIG_IR_GPIO_TX                               policy<{'arm64': 'm', 'arm64-qcom-rt': '-'}>
 CONFIG_IR_MESON                                 policy<{'arm64': '-'}>
@@ -1197,12 +1197,12 @@ CONFIG_KEYBOARD_SUN4I_LRADC                     policy<{'arm64': '-'}>
 CONFIG_KEYBOARD_TEGRA                           policy<{'arm64': '-'}>
 CONFIG_KHADAS_MCU_FAN_THERMAL                   policy<{'arm64': '-'}>
 CONFIG_KUNPENG_HCCS                             policy<{'arm64': '-'}>
-CONFIG_KVM_COMMON                               policy<{'arm64': 'y', 'arm64-qcom-rt': '-'}>
-CONFIG_KVM_GENERIC_DIRTYLOG_READ_PROTECT        policy<{'arm64': 'y', 'arm64-qcom-rt': '-'}>
-CONFIG_KVM_GENERIC_HARDWARE_ENABLING            policy<{'arm64': 'y', 'arm64-qcom-rt': '-'}>
-CONFIG_KVM_GUEST_MEMFD                          policy<{'arm64': 'y', 'arm64-qcom-rt': '-'}>
-CONFIG_KVM_MMIO                                 policy<{'arm64': 'y', 'arm64-qcom-rt': '-'}>
-CONFIG_KVM_VFIO                                 policy<{'arm64': 'y', 'arm64-qcom-rt': '-'}>
+CONFIG_KVM_COMMON                               policy<{'arm64': 'y'}>
+CONFIG_KVM_GENERIC_DIRTYLOG_READ_PROTECT        policy<{'arm64': 'y'}>
+CONFIG_KVM_GENERIC_HARDWARE_ENABLING            policy<{'arm64': 'y'}>
+CONFIG_KVM_GUEST_MEMFD                          policy<{'arm64': 'y'}>
+CONFIG_KVM_MMIO                                 policy<{'arm64': 'y'}>
+CONFIG_KVM_VFIO                                 policy<{'arm64': 'y'}>
 CONFIG_LAN966X_OIC                              policy<{'arm64': '-'}>
 CONFIG_LAN969X_SWITCH                           policy<{'arm64': '-'}>
 CONFIG_LEDS_SC27XX_BLTC                         policy<{'arm64': '-'}>
@@ -1378,7 +1378,7 @@ CONFIG_MV_XOR                                   policy<{'arm64': '-'}>
 CONFIG_MXC_CLK                                  policy<{'arm64': '-'}>
 CONFIG_MXC_CLK_SCU                              policy<{'arm64': '-'}>
 CONFIG_MXS_DMA                                  policy<{'arm64': '-'}>
-CONFIG_NEED_KVM_DIRTY_RING_WITH_BITMAP          policy<{'arm64': 'y', 'arm64-qcom-rt': '-'}>
+CONFIG_NEED_KVM_DIRTY_RING_WITH_BITMAP          policy<{'arm64': 'y'}>
 CONFIG_NETFILTER_XTABLES_LEGACY                 policy<{'arm64': 'y', 'arm64-qcom-rt': '-'}>
 CONFIG_NETFILTER_XT_TARGET_NOTRACK              policy<{'arm64': 'm', 'arm64-qcom-rt': '-'}>
 CONFIG_NETFILTER_XT_TARGET_TRACE                policy<{'arm64': 'm', 'arm64-qcom-rt': '-'}>
@@ -1410,7 +1410,7 @@ CONFIG_NPCM_ADC                                 policy<{'arm64': '-'}>
 CONFIG_NUMA_BALANCING                           policy<{'arm64': 'y', 'arm64-qcom-rt': '-'}>
 CONFIG_NVEC_PAZ00                               policy<{'arm64': '-'}>
 CONFIG_NVEC_POWER                               policy<{'arm64': '-'}>
-CONFIG_NVHE_EL2_DEBUG                           policy<{'arm64': 'n', 'arm64-qcom-rt': '-'}>
+CONFIG_NVHE_EL2_DEBUG                           policy<{'arm64': 'n'}>
 CONFIG_NVMEM_APPLE_EFUSES                       policy<{'arm64': '-'}>
 CONFIG_NVMEM_APPLE_SPMI                         policy<{'arm64': '-'}>
 CONFIG_NVMEM_IMX_IIM                            policy<{'arm64': '-'}>
@@ -1802,11 +1802,11 @@ CONFIG_POWER_RESET_OCELOT_RESET                 policy<{'arm64': '-'}>
 CONFIG_POWER_RESET_ODROID_GO_ULTRA_POWEROFF     policy<{'arm64': '-'}>
 CONFIG_POWER_RESET_SC27XX                       policy<{'arm64': '-'}>
 CONFIG_POWER_RESET_TORADEX_EC                   policy<{'arm64': '-'}>
-CONFIG_PREEMPT_NOTIFIERS                        policy<{'arm64': 'y', 'arm64-qcom-rt': '-'}>
+CONFIG_PREEMPT_NOTIFIERS                        policy<{'arm64': 'y'}>
 CONFIG_PREEMPT_RT                               policy<{'arm64': 'n', 'arm64-qcom-rt': 'y'}>
 CONFIG_PREEMPT_RT_NEEDS_BH_LOCK                 policy<{'arm64-qcom-rt': 'n'}>
 CONFIG_PRU_REMOTEPROC                           policy<{'arm64': '-'}>
-CONFIG_PTDUMP_STAGE2_DEBUGFS                    policy<{'arm64': 'n', 'arm64-qcom-rt': '-'}>
+CONFIG_PTDUMP_STAGE2_DEBUGFS                    policy<{'arm64': 'n'}>
 CONFIG_PTP_QCOM_CLOCK_TSC                       policy<{'arm64': '-'}>
 CONFIG_PWC_RZV2M                                policy<{'arm64': '-'}>
 CONFIG_PWM_AIROHA                               policy<{'arm64': '-'}>
